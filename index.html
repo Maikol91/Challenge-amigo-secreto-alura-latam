@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main-content">
+        <!-- Banner -->
+        <header class="header-banner">
+            <h1 class="main-title">Amigo Secreto</h1>
+            <img src="assets/amigo-secreto.png" alt="Imagen representativa de amigo secreto">
+        </header>
+
+        <!-- Sección de entrada -->
+        <section class="input-section">
+            <h2 class="section-title">Ingresa los nombres de tus amigos</h2>
+
+            <div class="input-wrapper">
+                <input 
+                    id="amigo" 
+                    type="text" 
+                    class="input-title" 
+                    placeholder="Escribe un nombre"
+                >
+                <button class="button-add" onclick="agregarAmigo()">Añadir</button>
+            </div>
+
+            <!-- Lista de amigos añadidos -->
+            <ul id="listaAmigos"></ul>
+
+            <!-- Botón de sorteo -->
+            <div class="button-container">
+                <button class="button-draw" onclick="sortearAmigo()">
+                    <img src="assets/play_circle_outline.png" alt="Ícono para sortear">
+                    Sortear amigo
+                </button>
+            </div>
+
+            <!-- Resultado del sorteo -->
+            <ul id="resultado" class="result-list"></ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
